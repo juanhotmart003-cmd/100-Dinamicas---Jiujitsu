@@ -627,9 +627,9 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
           <div class="pbox">
             <div class="p-old">Valor total US$74</div>
             <div class="p-tag">Hoy por solo</div>
-            <div class="p-main">US$12,60</div>
+            <div class="p-main">US$12</div>
             <div class="p-type">Pago único</div>
-            <div class="p-save">🎉 Ahorras US$61,40</div>
+            <div class="p-save">🎉 Ahorras US$62</div>
             <a class="btn pulse" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">Quiero mi acceso ahora</a>
             <div class="p-local" id="pLocal">Aproximadamente en tu moneda: <b id="pLocalV"></b></div>
             <div class="trust">🔒 Pago seguro · ⚡ Acceso inmediato</div>
@@ -686,7 +686,7 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
       <details><summary>¿Cómo recibo el acceso?</summary><p>Apenas se confirma el pago, recibes el acceso en tu correo y puedes ver los videos en el celular, la tablet, la computadora o la TV.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero mi acceso</a></details>
       <details><summary>¿Necesito equipos o compañero?</summary><p>No. Solo tu cuerpo y un espacio pequeño. Una colchoneta ayuda, pero no es obligatoria.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero empezar</a></details>
       <details><summary>¿Sirve si soy principiante?</summary><p>Sí. Los ejercicios son para todos los niveles y puedes empezar por la zona del cuerpo que más necesitas.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero empezar</a></details>
-      <details><summary>¿En qué moneda pago?</summary><p>El precio es US$12,60 y el checkout te muestra el valor en tu moneda local. Puedes pagar con tarjeta y otros métodos disponibles en tu país.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero mi acceso</a></details>
+      <details><summary>¿En qué moneda pago?</summary><p>El precio es US$12 y el checkout te muestra el valor en tu moneda local. Puedes pagar con tarjeta y otros métodos disponibles en tu país.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero mi acceso</a></details>
       <details><summary>¿Es un pago único?</summary><p>Sí. Pagas una vez y tienes acceso de por vida, sin mensualidades.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero acceso de por vida</a></details>
       <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía. Pides el reembolso y recibes el valor completo.</p><a class="fbtn" href="https://pay.hotmart.com/Y108710845E?checkoutMode=10">👉 Quiero probar sin riesgo</a></details>
     </div>
@@ -705,7 +705,7 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 <script>
 /* precio aproximado en la moneda local del visitante */
 (function(){
-  var USD=12.6,el=document.getElementById('pLocal'),out=document.getElementById('pLocalV');if(!el)return;
+  var USD=12,el=document.getElementById('pLocal'),out=document.getElementById('pLocalV');if(!el)return;
   var C={MX:['MXN',18.5],CO:['COP',4000],AR:['ARS',1400],CL:['CLP',940],PE:['PEN',3.6],BO:['BOB',6.96],UY:['UYU',40],PY:['PYG',7500],GT:['GTQ',7.7],CR:['CRC',505],DO:['DOP',62],HN:['HNL',26],NI:['NIO',36.7],ES:['EUR',0.88],BR:['BRL',5.6],VE:['USD',1],EC:['USD',1],PA:['USD',1],SV:['USD',1],PR:['USD',1],US:['USD',1]};
   var TZ={'Mexico':'MX','Mexico_City':'MX','Cancun':'MX','Monterrey':'MX','Merida':'MX','Matamoros':'MX','Chihuahua':'MX','Hermosillo':'MX','Mazatlan':'MX','Tijuana':'MX','Bahia_Banderas':'MX','Ojinaga':'MX','Bogota':'CO','Buenos_Aires':'AR','Cordoba':'AR','Mendoza':'AR','Salta':'AR','Jujuy':'AR','Tucuman':'AR','Catamarca':'AR','La_Rioja':'AR','San_Juan':'AR','San_Luis':'AR','Rio_Gallegos':'AR','Ushuaia':'AR','Santiago':'CL','Punta_Arenas':'CL','Lima':'PE','La_Paz':'BO','Montevideo':'UY','Asuncion':'PY','Guatemala':'GT','Costa_Rica':'CR','Santo_Domingo':'DO','Tegucigalpa':'HN','Managua':'NI','Madrid':'ES','Canary':'ES','Caracas':'VE','Sao_Paulo':'BR','Bahia':'BR','Fortaleza':'BR','Recife':'BR','Belem':'BR','Manaus':'BR','Cuiaba':'BR','Campo_Grande':'BR','Porto_Velho':'BR','Boa_Vista':'BR','Rio_Branco':'BR','Maceio':'BR','Araguaina':'BR','Santarem':'BR','Noronha':'BR','New_York':'US','Chicago':'US','Denver':'US','Los_Angeles':'US','Phoenix':'US','Guayaquil':'EC','Panama':'PA','El_Salvador':'SV','Puerto_Rico':'PR'};
   var cc=null;
@@ -717,7 +717,7 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
     var v=USD*rate,dig=v>=1000?0:2;
     var r=dig?v:Math.round(v);
     var txt;try{txt=new Intl.NumberFormat(cur==='EUR'?'es-ES':'es-419',{style:'currency',currency:cur,currencyDisplay:'narrowSymbol',maximumFractionDigits:dig,minimumFractionDigits:dig}).format(r);}catch(e){txt=r.toFixed(dig)+' '+cur;}
-    if(cur==='USD')txt='US$12,60';out.textContent=(cur==='EUR'||txt.indexOf(cur)>=0||cur==='USD')?txt+(cur==='USD'?' USD':''):txt+' '+cur;el.hidden=false;
+    if(cur==='USD')txt='US$12';out.textContent=(cur==='EUR'||txt.indexOf(cur)>=0||cur==='USD')?txt+(cur==='USD'?' USD':''):txt+' '+cur;el.hidden=false;
   }
   show(C[cc][1]);
   try{fetch('https://open.er-api.com/v6/latest/USD').then(function(r){return r.json()}).then(function(d){if(cur!=='USD'&&d&&d.rates&&d.rates[cur])show(d.rates[cur]);}).catch(function(){});}catch(e){}
